@@ -1,2 +1,5 @@
 # olymel-preventifs
-Données de maintenance préventive pour les équipements Olympel.
+
+Liste des équipements et interventions de maintenance préventive.
+
+Les données sont disponibles dans [`data.json`](data.json).
